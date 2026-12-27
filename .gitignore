@@ -1,0 +1,13 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.pyc
+
+# Raw data & local database files
+data/raw/*
+data/processed/*.db
+data/processed/*.sqlite
+
+# Keep empty folder placeholders
+!data/raw/.gitkeep
+!data/processed/.gitkeep
